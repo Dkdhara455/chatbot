@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+pydantic
+langchain
+langchain-google-genai
+qdrant-client
+PyPDF2
+pandas
+requests
+sentence-transformers
+python-dotenv
